@@ -1,0 +1,6 @@
+primary_provider      =
+secondary_provider    =
+primary_vpc_cidr      =
+secondary_vpc_cidr    =
+primary_subnet_cidr   =
+secondary_subnet_cidr =
